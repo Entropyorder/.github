@@ -2,6 +2,8 @@
 
 **Post-training data infrastructure for frontier model labs.**
 
+🌐 **[Official site →](https://entropyorder.github.io/Entropyorder/)**
+
 We feed high-quality RL / SFT / Eval data to base-model post-training labs. The bottleneck in the capability race isn't compute — it's expert-grade training signal: scarce, expensive, and too slow to keep up with rapid base-model iteration. We exist to fix that.
 
 ## 🔄 The shift
@@ -24,42 +26,42 @@ Expert knowledge — distilled into Agent Orchestrators — acts as task designe
 
 ## 🧱 Four production Harnesses
 
-Our repos aren't demos — each is a working piece of one of the pipelines below. Together they trace the loop from raw asset to verifiable training signal.
+None of these are demos — each is a working piece of one of the pipelines below. Together they trace the loop from raw asset to verifiable training signal. Harness source is private; the public entry point is the [official site](https://entropyorder.github.io/Entropyorder/).
 
 ### 1️⃣ Multi-agent synthesis
 Science reasoning, math, AI for Science, complex QA, PhD-level eval — drives HLE, SFE, hard-math, MicroVQA, MSEarth, SciCode-style products.
 
-- [Math-Forge](https://github.com/Entropyorder/Math-Forge) & [MathForge_Mulitimodal](https://github.com/Entropyorder/MathForge_Mulitimodal) — hard-math generation, incl. multimodal variants
-- [Stem-Video-QA-Studio](https://github.com/Entropyorder/Stem-Video-QA-Studio) — STEM video reasoning
-- [Paper-QA-Expert](https://github.com/Entropyorder/Paper-QA-Expert) · [Paper_QA_CLI](https://github.com/Entropyorder/Paper_QA_CLI) · [Paper-Filter](https://github.com/Entropyorder/Paper-Filter) — AI-for-Science paper search, filter & expert QA
+- `Math-Forge` & `MathForge_Mulitimodal` — hard-math generation, incl. multimodal variants
+- `Stem-Video-QA-Studio` — STEM video reasoning
+- `Paper-QA-Expert` · `Paper_QA_CLI` · `Paper-Filter` — AI-for-Science paper search, filter & expert QA
 
 ### 2️⃣ Long-document extraction & matching
 Textbooks, PDFs, scans, long knowledge assets → structured QA, knowledge points, image problems, solutions, training samples.
 
-- [Book-QA-Extract](https://github.com/Entropyorder/Book-QA-Extract) — textbook / long-doc → structured QA
-- [pdf-exercise-crawler](https://github.com/Entropyorder/pdf-exercise-crawler) — PDF exercise crawling + AI subject classification
+- `Book-QA-Extract` — textbook / long-doc → structured QA
+- `Exercise-Crawler` — PDF exercise crawling + AI subject classification
 
 ### 3️⃣ Agent synthesis, eval & toolchain
 Tool-use trajectories and long-horizon tasks for Agent SFT / RL — OpenClaw, AgentOS, SkillBench-shaped data.
 
-- [Trajectory-Orchestrator](https://github.com/Entropyorder/Trajectory-Orchestrator) — tool-use trajectory generation toolkit
-- [Openclaw-Syn](https://github.com/Entropyorder/Openclaw-Syn) — OpenClaw trajectory synthesis
-- [Skills-QA-Expert](https://github.com/Entropyorder/Skills-QA-Expert) — SkillBench-style skill / tool eval
-- [MultiModels-Sample-Script](https://github.com/Entropyorder/MultiModels-Sample-Script) — multi-model candidate sampling for generation
+- `Trajectory-Orchestrator` — tool-use trajectory generation toolkit
+- `Openclaw-Syn` — OpenClaw trajectory synthesis
+- `Skills-QA-Expert` — SkillBench-style skill / tool eval
+- `MultiModels-Sample-Script` — multi-model candidate sampling for generation
 
 ### 4️⃣ Cross-modal alignment
 Video / audio / image / text understanding & alignment — streaming video response, fine-grained AV alignment, camera-movement data, art appreciation.
 
-- [Worldengine-Data-Collector](https://github.com/Entropyorder/Worldengine-Data-Collector) — frame-aligned video + telemetry (camera-movement / kinematics)
-- [Mirror-Disdirection-QA](https://github.com/Entropyorder/Mirror-Disdirection-QA) — mirror / contour perception eval
-- [Art-Wiki-Expert](https://github.com/Entropyorder/Art-Wiki-Expert) — art appreciation expert data
-- [Omni-Studio](https://github.com/Entropyorder/Omni-Studio) — multimodal alignment studio
-- [Social-World-Model](https://github.com/Entropyorder/Social-World-Model) — social-scene world model data
+- `Worldengine-Data-Collector` — frame-aligned video + telemetry (camera-movement / kinematics)
+- `Mirror-Disdirection-QA` — mirror / contour perception eval
+- `Art-Wiki-Expert` — art appreciation expert data
+- `Omni-Studio` — multimodal alignment studio
+- `Social-World-Model` — social-scene world model data
 
 ### 🔎 Information retrieval
 Open-ended, long-chain real-world retrieval challenges.
 
-- [Search-Align-Studio](https://github.com/Entropyorder/Search-Align-Studio) — long-chain retrieval & search-alignment data
+- `Search-Align-Studio` — long-chain retrieval & search-alignment data
 
 ## 🎯 The signal that matters
 
