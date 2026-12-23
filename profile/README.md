@@ -2,7 +2,7 @@
 
 **Post-training data infrastructure for frontier model labs.**
 
-🌐 **[Official site →](https://entropyorder.github.io/Entropyorder/)**
+🌐 **[Official site →](https://www.entropyorder.net/en/)**
 
 We feed high-quality RL / SFT / Eval data to base-model post-training labs. The bottleneck in the capability race isn't compute — it's expert-grade training signal: scarce, expensive, and too slow to keep up with rapid base-model iteration. We exist to fix that.
 
@@ -26,7 +26,7 @@ Expert knowledge — distilled into Agent Orchestrators — acts as task designe
 
 ## 🧱 Four production Harnesses
 
-None of these are demos — each is a working piece of one of the pipelines below. Together they trace the loop from raw asset to verifiable training signal. Harness source is private; the public entry point is the [official site](https://entropyorder.github.io/Entropyorder/).
+None of these are demos — each is a working piece of one of the pipelines below. Together they trace the loop from raw asset to verifiable training signal. Harness source is private; the public entry point is the [official site](https://www.entropyorder.net/en/).
 
 ### 1️⃣ Multi-agent synthesis
 Science reasoning, math, AI for Science, complex QA, PhD-level eval — drives HLE, SFE, hard-math, MicroVQA, MSEarth, SciCode-style products.
